@@ -39,6 +39,8 @@ autodoc_default_options = {"members": False}
 html_theme = "furo"
 html_title = f"osim2mujoco {version}"
 html_static_path = ["_static"]
+html_logo = "_static/logo.png"
+html_favicon = "_static/logo.png"
 html_theme_options = {
     "source_repository": REPO,
     "source_branch": "main",

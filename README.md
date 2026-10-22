@@ -1,4 +1,19 @@
-# osim2mujoco
+<p align="center">
+  <img src="docs/_static/logo.png" alt="osim2mujoco logo" width="140">
+</p>
+
+<h1 align="center">osim2mujoco</h1>
+
+<p align="center">
+  Validated OpenSim → MuJoCo conversion for lower-limb gait models
+</p>
+
+<p align="center">
+  <a href="https://osim2mujoco.readthedocs.io"><img src="https://readthedocs.org/projects/osim2mujoco/badge/?version=latest" alt="Docs"></a>
+  <a href="https://github.com/wafisharif/osim2mujoco/actions/workflows/tool.yml"><img src="https://github.com/wafisharif/osim2mujoco/actions/workflows/tool.yml/badge.svg" alt="Tests"></a>
+  <img src="https://img.shields.io/badge/python-3.11%E2%80%933.13-blue" alt="Python 3.11–3.13">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-green" alt="License: Apache 2.0"></a>
+</p>
 
 OpenSim → MuJoCo conversion for lower-limb gait models, with a validation report for every
 converted model. It's a specialised fork of [MyoConverter](https://github.com/MyoHub/myoconverter), and an independent
