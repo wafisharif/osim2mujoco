@@ -16,40 +16,9 @@
 </p>
 
 OpenSim → MuJoCo conversion for lower-limb gait models, with a validation report for every
-converted model. It's a specialised fork of [MyoConverter](https://github.com/MyoHub/myoconverter), and an independent
+converted model. It's a specialized fork of [MyoConverter](https://github.com/MyoHub/myoconverter), and an independent
 project (not affiliated with the OpenSim or MuJoCo teams). Documentation: <https://osim2mujoco.readthedocs.io>.
-The command is `o2m` (`osim2mujoco` also works). Until 2026-10-14 the project was called lowlimb-converter (its command
-`lowlimb-convert` still works); results and logs from before then use that name.
-
-> **Status: Stations 2–5 pass for both gait models and Rajagopal 2016 (RajagopalLaiUhlrich2023: Station 2), and Station
-> 6 takes the converter past MyoConverter's documented limitations on all 56 model files OpenSim distributes (gates
-> L0–L6 pass; L7, contact dynamics on unseen drops, fails and is an open item).** The pipeline runs on Python 3.12,
-> OpenSim 4.6, MuJoCo 3.15 and NumPy 2 with no Docker (verified on Linux; the lockfile includes Apple Silicon wheels,
-> but the native macOS run is not verified yet). Compared with MyoConverter's conversions of the same models:
-> - every body is within 0.22 mm of OpenSim in every tested pose for the gait models (MyoConverter: 0.89 mm) and
->   0.15 mm for Rajagopal 2016 (MyoConverter: 15.6 mm at the knee);
-> - muscle moment arms are 4–9× closer to OpenSim's on average over random poses for the gait models and 3.6× for
->   Rajagopal 2016 (0.46 vs 1.64 mm), whose wrapping paths now take the same side of each wrap object as OpenSim's;
-> - static muscle forces are 3–5× closer at full activation and 5–10× closer when passive for the gait models
->   (Rajagopal 2016: 2.8× and 6.5×);
-> - along OpenSim's own walking data, muscle lengths are 33–42× closer (Rajagopal 2016: 39×), moment arms 11–15×
->   closer (5.6×), and the joint moments needed to walk 1.4–1.6× closer (10×);
-> - 54 of OpenSim's 56 model files convert (MyoConverter: 40), with contact geometry, limit forces, path actuators
->   and springs, four more joint types and exact mass properties, each checked against OpenSim (contact dynamics are
->   calibrated but don't yet follow OpenSim on tilted or sliding drops).
->
-> Details: [`station2/FINDINGS.md`](station2/FINDINGS.md), [`station3/FINDINGS.md`](station3/FINDINGS.md),
-> [`station4/FINDINGS.md`](station4/FINDINGS.md), [`station5/FINDINGS.md`](station5/FINDINGS.md),
-> [`station6/FINDINGS.md`](station6/FINDINGS.md), and where this fork stands on each of MyoConverter's documented
-> limitations: [`LIMITATIONS.md`](LIMITATIONS.md). Four muscle-force results miss the Station 4 tolerance against
-> MyoConverter; each is listed with a test-backed reason (two hip flexors only in hip extension beyond −90°, where
-> OpenSim's own path jumps; two Rajagopal muscles only against MyoConverter's luckier copy of a muscle whose mirror
-> image it got far worse). Open-loop replay of muscle excitations (Station 5 level 3, reported only) parts from OpenSim
-> within milliseconds in every column, MyoConverter's included.
-> Plan: [project pipeline doc](https://claude.ai/code/artifact/41e46ee4-a7c3-42bc-82d8-dd94af3ef801) ·
-> log: [`EXPERIMENTS.md`](EXPERIMENTS.md) · gates: [`baseline/GATES.md`](baseline/GATES.md), [`station1/GATES.md`](station1/GATES.md),
-> [`station2/GATES.md`](station2/GATES.md), [`station3/GATES.md`](station3/GATES.md), [`station4/GATES.md`](station4/GATES.md),
-> [`station5/GATES.md`](station5/GATES.md), [`station6/GATES.md`](station6/GATES.md)
+The command is `o2m` (`osim2mujoco` also works).
 
 ## Quick start
 
