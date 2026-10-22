@@ -11,7 +11,7 @@ Open an issue with the OpenSim model (or a link to it), the command you ran, and
 
 ## Changing the converter
 
-The project follows a gated plan ([pipeline doc](https://claude.ai/code/artifact/41e46ee4-a7c3-42bc-82d8-dd94af3ef801)):
+The project follows a gated plan:
 
 1. **Gates before results.** Pass/fail criteria for a station are written (in `stationN/GATES.md`) before any code
    for that station runs. A gate that turns out to be wrong is amended with a dated note, never silently edited.
