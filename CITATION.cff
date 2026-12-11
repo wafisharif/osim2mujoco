@@ -1,11 +1,31 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it and the MyoConverter papers it builds on."
 title: "osim2mujoco: validated OpenSim-to-MuJoCo conversion for lower-limb gait models"
+type: software
 authors:
   - family-names: Sharif
     given-names: Wafi
+    affiliation: "Queens High School for the Sciences"
+version: 1.0.0
+date-released: 2026-12-11
 license: Apache-2.0
 repository-code: "https://github.com/wafisharif/osim2mujoco"
+url: "https://osim2mujoco.readthedocs.io"
+abstract: "Open-source converter for lower-limb OpenSim musculoskeletal models to MuJoCo that reports each converted model's error against OpenSim."
+keywords:
+  - OpenSim
+  - MuJoCo
+  - musculoskeletal modeling
+  - biomechanics
+  - gait
+preferred-citation:
+  type: article
+  title: "osim2mujoco: Validated Conversion of Lower-Limb Musculoskeletal Models from OpenSim to MuJoCo"
+  authors:
+    - family-names: Sharif
+      given-names: Wafi
+  year: 2026
+  url: "https://arxiv.org/abs/2612.12688"
 references:
   - type: conference-paper
     title: "MyoSim: Fast and physiologically realistic MuJoCo models for musculoskeletal and exoskeletal studies"
